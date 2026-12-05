@@ -7,3 +7,8 @@ data/
 .DS_Store
 .venv/
 __pycache__/
+# Airflow local runtime files
+airflow/logs/
+airflow/*.db
+airflow/*.cfg
+airflow/*.pid
